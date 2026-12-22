@@ -1,0 +1,4 @@
+# Private kit files must never be committed
+*[Kk]it*.html
+*.pdf
+*.zip
